@@ -10,16 +10,21 @@
 
 * **Comming soon...**
 
+***
+
 # User Story & Product Backlog
 
 ![product backlog - sheet1-1](https://user-images.githubusercontent.com/30008464/45841835-2c64d980-bd45-11e8-9a4e-29d7cfc803d3.jpg)
+
+***
 
 # Persona
 
 ![persona](https://user-images.githubusercontent.com/30008464/45860686-bc7d4000-bd92-11e8-9286-6ec420c72427.PNG)
 
-# [UI Flows](https://www.draw.io/?lightbox=1&highlight=0000FF&edit=_blank&layers=1&nav=1&title=UI%20Flows#Uhttps%3A%2F%2Fdrive.google.com%2Fa%2Fku.th%2Fuc%3Fid%3D17eFig3DkLq6211PakM9yVmCdVYNnjTjG%26export%3Ddownload) (Mockup)
+***
 
+# [UI Flows](https://www.draw.io/?lightbox=1&highlight=0000FF&edit=_blank&layers=1&nav=1&title=UI%20Flows#Uhttps%3A%2F%2Fdrive.google.com%2Fa%2Fku.th%2Fuc%3Fid%3D17eFig3DkLq6211PakM9yVmCdVYNnjTjG%26export%3Ddownload) (Mockup)
 
 
 
