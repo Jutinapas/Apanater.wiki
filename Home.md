@@ -24,7 +24,7 @@
 
 ***
 
-# [UI Flows](https://www.draw.io/?lightbox=1&target=blank&highlight=EA6B66&edit=_blank&layers=1&nav=1&page=7&title=UI%20Flows#Uhttps%3A%2F%2Fdrive.google.com%2Fa%2Fku.th%2Fuc%3Fid%3D17eFig3DkLq6211PakM9yVmCdVYNnjTjG%26export%3Ddownload) (Mockup)
+# [UI Flows](https://www.draw.io/?lightbox=1&target=blank&highlight=EA6B66&edit=_blank&layers=1&nav=1&page=1&title=UI%20Flows#Uhttps%3A%2F%2Fdrive.google.com%2Fa%2Fku.th%2Fuc%3Fid%3D17eFig3DkLq6211PakM9yVmCdVYNnjTjG%26export%3Ddownload) (Mockup)
 
 
 
